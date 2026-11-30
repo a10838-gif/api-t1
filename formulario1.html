@@ -1,26 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>exemplo de formulario</title>
     <style>
-body{background-color: lightskyblue;
-font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-font-size: 22px;
-text-align: justify;
-}
+        body {
+            background-color: lightskyblue;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 22px;
+            text-align: justify;
+        }
 
-h1{font-size: 35px;
-    color: blue;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-text-align: center;}
+        h1 {
+            font-size: 35px;
+            color: blue;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            text-align: center;
+        }
 
-form{margin-left: 50px;}
-
-
+        form {
+            margin-left: 50px;
+        }
     </style>
 </head>
+
 <body>
     <h1>exemplo de formularios 1</h1>
     <form action="" method="post">
@@ -28,49 +33,52 @@ form{margin-left: 50px;}
             <legend for="fieldset">dados pessoais</legend>
 
 
-<table>
+            <table>
 
-        <label for="nomep">nome: </label>
-        
-        
-        <input type="text" name="nomep" maxlength="100"  size="150" required><br>
-        <label for="morada">morada:</label>
-<input type="text" name="morada" maxlength="300" size="150" required> <br>
-<label for="email">email:</label>
-<input type="email" name="email" size="150" required><br>
-<label for="telefone">telefone:</label>
-<input type="number"required><br>
-<label for="datanasc">data de nascimento</label>
-<input type="date" required><br>
-</fieldset>
-<fieldset>
-    
-    <legend>dados complementares</legend>
-    <label for="estado">estado civil</label>
-    <input type="radio"required name="estado" value="solteiro">solteiro
-    <input type="radio"required name="estado" value="casado">casado
-    <input type="radio"required name="estado" value="viuvo">viuvo
-    <input type="radio"required name="estado" value="divorciado">divorciado
-    <label for="regiao">regiao:</label><br>
-<select name="regiao" id="regiao"><br>
-<option value="1">norte</option>
-<option value="2">centro</option>
-<option value="3">sul</option>
-<select><br>
-    <label for="desporto">desportos favoritos</label>
-    <input type="checkbox" id="desporto1" value="1">footbol
-<input type="checkbox" id="desporto2" value="2">voleibol
-<input type="checkbox" id="desporto3" value="3" checked>padel
-<input type="checkbox" id="desporto4" value="4">badminton
+                <label for="nomep">nome: </label>
 
 
-</table>
+                <input type="text" name="nomep" maxlength="100" size="150" required><br>
+                <label for="morada">morada:</label>
+                <input type="text" name="morada" maxlength="300" size="150" required> <br>
+                <label for="email">email:</label>
+                <input type="email" name="email" size="150" required><br>
+                <label for="telefone">telefone:</label>
+                <input type="number" required><br>
+                <label for="datanasc">data de nascimento</label>
+                <label for="senha">password:</label>
+                <input type="password" name="senha" required><br <input type="date" required><br>
+        </fieldset>
+        <table>
+        <fieldset>
 
-</fieldset>
-<center><input type="submit" value="submeter formulario"> </center>
+            <legend>dados complementares</legend>
+            <label for="estado">estado civil</label>
+            <input type="radio" required name="estado" value="solteiro">solteiro
+            <input type="radio" required name="estado" value="casado">casado
+            <input type="radio" required name="estado" value="viuvo">viuvo
+            <input type="radio" required name="estado" value="divorciado">divorciado
+            <label for="regiao">regiao:</label><br>
+            <select name="regiao" id="regiao"><br>
+                <option value="1">norte</option>
+                <option value="2">centro</option>
+                <option value="3">sul</option>
+                <select><br>
+                    <label for="desporto">desportos favoritos</label>
+                    <input type="checkbox" id="desporto1" value="1">footbol
+                    <input type="checkbox" id="desporto2" value="2">voleibol
+                    <input type="checkbox" id="desporto3" value="3" checked>padel
+                    <input type="checkbox" id="desporto4" value="4">badminton
+
+
+                    </table>
+
+        </fieldset>
+        <center><input type="submit" value="submeter formulario"> </center>
 
     </form>
 
-    
+
 </body>
+
 </html>

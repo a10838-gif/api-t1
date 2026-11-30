@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha de Inscrição</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            max-width: 600px;
+        }
+
+        th, td {
+            border: 1px solid #000;
+            padding: 8px;
+            text-align: left;
+        }
+
+        input, select {
+            box-sizing: border-box;
+            width: 100%;
+            padding: 6px;
+        }
+
+        .botoes {
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+    <h1>Ficha de Inscrição</h1>
+
+    <form>
+        <table>
+            <tr>
+                <th colspan="2">Dados pessoais</th>
+            </tr>
+            <tr>
+                <td><label for="nome">Nome:</label></td>
+                <td><input type="text" id="nome" name="nome" required></td>
+            </tr>
+            <tr>
+                <td><label for="cartao-cidadao">Cartão de Cidadão:</label></td>
+                <td><input type="text" id="cartao-cidadao" name="cartao-cidadao" required></td>
+            </tr>
+            <tr>
+                <td><label for="nif">NIF:</label></td>
+                <td><input type="text" id="nif" name="nif" required></td>
+            </tr>
+            <tr>
+                <td><label for="morada">Morada:</label></td>
+                <td><input type="text" id="morada" name="morada" required></td>
+            </tr>
+            <tr>
+                <td><label for="email">E-mail:</label></td>
+                <td><input type="email" id="email" name="email" required></td>
+            </tr>
+            <tr>
+                <td><label for="sexo">Sexo:</label></td>
+                <td>
+                    <select id="sexo" name="sexo" required>
+                        <option value="">Selecione</option>
+                        <option value="feminino">Feminino</option>
+                        <option value="masculino">Masculino</option>
+                        <option value="outro">Outro</option>
+                        <option value="nao-indicar">Prefiro não indicar</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="situacao-civil">Situação civil:</label></td>
+                <td>
+                    <select id="situacao-civil" name="situacao-civil" required>
+                        <option value="">Selecione</option>
+                        <option value="solteiro">Solteiro/a</option>
+                        <option value="casado">Casado/a</option>
+                        <option value="uniao-de-facto">União de facto</option>
+                        <option value="divorciado">Divorciado/a</option>
+                        <option value="viuvo">Viúvo/a</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" class="botoes">
+                    <button type="reset">Limpar</button>
+                    <button type="submit">Enviar</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
